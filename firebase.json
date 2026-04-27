@@ -1,0 +1,36 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "automated-room-controller",
+          "appId": "1:345113684978:android:8a5e59de7b7d717bbf196b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "automated-room-controller",
+          "configurations": {
+            "android": "1:345113684978:android:8a5e59de7b7d717bbf196b",
+            "web": "1:345113684978:web:f9f9b074aacd4d70bf196b"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

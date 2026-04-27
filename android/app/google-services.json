@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "345113684978",
+    "firebase_url": "https://automated-room-controller-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "automated-room-controller",
+    "storage_bucket": "automated-room-controller.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345113684978:android:2257c10f46b19a00bf196b",
+        "android_client_info": {
+          "package_name": "com.example.fypexecpresence"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVKhHsADM-ITDj2hVm7dcHvDgm645mjzM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345113684978:android:8a5e59de7b7d717bbf196b",
+        "android_client_info": {
+          "package_name": "com.example.project_muhammadhasif"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVKhHsADM-ITDj2hVm7dcHvDgm645mjzM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
